@@ -1,6 +1,6 @@
 # 100 Days of Python
 
-I'm a beginner solving one Python problem a day for 100 days, with the goal of reaching a solid intermediate level by Day 100.
+Just brushing up my python problem skills without using AI.
 
 ## Progress
 
